@@ -10,15 +10,23 @@ Official skills for [FideliOS](https://github.com/fideliosai/fidelios) — AI Ag
 
 ## Installation
 
+Clone this repo and copy the skill folder into your Claude Code skills directory:
+
 ```bash
-# Install a skill into Claude Code
-npx ctx7@latest skills install /fideliosai/skills op-secrets
+git clone https://github.com/fideliosai/skills.git /tmp/fidelios-skills
+cp -r /tmp/fidelios-skills/op-secrets ~/.claude/skills/op-secrets
 ```
 
-Or manually: copy the skill folder into `~/.claude/skills/`.
+Or clone directly into skills:
+
+```bash
+git clone https://github.com/fideliosai/skills.git ~/.claude/skills/fidelios-skills
+# Then symlink or copy the skills you need:
+ln -s ~/.claude/skills/fidelios-skills/op-secrets ~/.claude/skills/op-secrets
+```
 
 ## Requirements
 
 Skills are designed for [Claude Code](https://claude.com/claude-code) agents running inside FideliOS, but work standalone with any Claude Code session.
 
-Individual skill prerequisites (e.g., `op-secrets` requires 1Password CLI) are documented in each skill's `SKILL.md`.
+Individual skill prerequisites (e.g., `op-secrets` requires [1Password CLI](https://developer.1password.com/docs/cli/get-started/)) are documented in each skill's `SKILL.md`.
